@@ -44,7 +44,7 @@ Updated as test builds land. Public download is still the old build until the ne
 - **0.13.0-0.13.3** PC boxes/items/release, Hall of Fame. Test crash fixed. Phone green.
 - **0.14.0** HD Fly map. Working, some bugs being fixed.
 - **0.15.0** Project Delta name/title, install name `project-delta.starsmod`.
-- **0.16.0-0.16.5** HD map, title splash replacing intro, startup performance fixes, Continue polish. Testing now.
+- **0.16.0-0.16.6** HD map, title splash replacing intro, startup performance fixes, Continue polish. Testing now.
 
 ### Next
 - Trainer Card, keyboard/naming, shops.
